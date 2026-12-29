@@ -1,0 +1,33 @@
+{
+  "selected": "mobile_ft",
+  "seed": 42,
+  "labels": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "split_sha256": "a10a1dd02ffaba31f9ec731e63596465ba7888599b49fa9d290943ad95497694",
+  "weights": "MobileNet_V2_Weights.IMAGENET1K_V2",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "resize": [
+    232
+  ],
+  "crop": [
+    224
+  ],
+  "interpolation": "InterpolationMode.BILINEAR",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}

@@ -1,0 +1,16 @@
+id,object,label,full,crop,url,license
+0,Glass bottle,glass,glass,glass,https://img.tacodataset.org/thumb/33978196618_640.jpg,
+4,Drink can,metal,metal,metal,https://img.tacodataset.org/thumb/33978199868_640.jpg,
+8,Clear plastic bottle,plastic,plastic,paper,https://img.tacodataset.org/thumb/47803335992_640.jpg,
+18,Drink can,metal,metal,plastic,https://img.tacodataset.org/thumb/40888879023_640.jpg,
+29,Drink can,metal,glass,metal,https://img.tacodataset.org/thumb/33978206868_640.jpg,
+36,Clear plastic bottle,plastic,paper,metal,https://img.tacodataset.org/thumb/47066071374_640.jpg,
+37,Glass bottle,glass,metal,metal,https://img.tacodataset.org/thumb/33978209058_640.jpg,
+39,Glass bottle,glass,cardboard,paper,https://img.tacodataset.org/thumb/47855510951_640.jpg,
+101,Clear plastic bottle,plastic,paper,metal,https://img.tacodataset.org/thumb/48701317622_640.jpg,CC
+120,Normal paper,paper,metal,metal,https://img.tacodataset.org/thumb/48694147321_640.jpg,CC
+131,Corrugated carton,cardboard,paper,paper,https://img.tacodataset.org/thumb/48694143141_640.jpg,CC
+742,Normal paper,paper,metal,metal,https://img.tacodataset.org/thumb/46939446335_640.jpg,
+913,Normal paper,paper,trash,metal,https://img.tacodataset.org/thumb/32911974187_640.jpg,
+947,Corrugated carton,cardboard,paper,cardboard,https://img.tacodataset.org/thumb/40889499713_640.jpg,
+1104,Corrugated carton,cardboard,cardboard,cardboard,https://img.tacodataset.org/thumb/32912101467_640.jpg,
